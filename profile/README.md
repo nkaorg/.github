@@ -1,5 +1,6 @@
 <p align='center'><img width='300px' src='https://user-images.githubusercontent.com/72265661/165966187-0642e819-6f2f-4d94-9f74-58bed48eb0f4.png'></img></p>
 <h1 align='center'>NKA Development Group</h1>
+<h2 align='center'>NOTICE: Starting 15/05/2026, we will be transitioning our organisation's links from PyBotDevs to nkaorg.</h2>
 
 ## About us...
 
