@@ -1,6 +1,6 @@
 <p align='center'><img width='300px' src='https://user-images.githubusercontent.com/72265661/165966187-0642e819-6f2f-4d94-9f74-58bed48eb0f4.png'></img></p>
 <h1 align='center'>NKA Development Group</h1>
-<h2 align='center'>NOTICE: Starting 15/05/2026, we will be transitioning our organisation's links from PyBotDevs to nkaorg.</h2>
+<h2 align='center'>NOTICE: Starting 12/12/2026, all NKA redirect links hold the nkaorg token.</h2>
 
 ## About us...
 
@@ -11,9 +11,9 @@ We are a development team, we code in Python.
 We create various types of Discord bots, including moderating bots, economical bots, and more. Feel free to submit your ideas via head members' Discord!
 
 ### Our bots
-- [isobot](https://github.com/PyBotDevs/isobot)
+- [isobot](https://github.com/nkaorg/isobot)
 - [iso6.9](https://github.com/XyrenTheCoder/iso6.9-cogs)
-- [Codebot](https://github.com/PyBotDevs/Codebot)
+- [Codebot](https://github.com/nkaorg/Codebot)
 
 ### Our rules
 - **Reduce, Reuse, and Rewrite** - notsniped
